@@ -1,13 +1,13 @@
-- category: "Main Publications"
-  year: 2026
-  title: "Fast but False Progress on Benchmarks with Richer Feedback"
-  authors: "Y. Allouah, J. Duchi, S. Koyejo."
-  recent: true
-  links:
-    - label: website
-      url: https://false-benchmark-progress.com
-    - label: code
-      url: https://github.com/ysfalh/false-benchmark-progress
+# - category: "Main Publications"
+#   year: 2026
+#   title: "Fast but False Progress on Benchmarks with Richer Feedback"
+#   authors: "Y. Allouah, J. Duchi, S. Koyejo."
+#   recent: true
+#   links:
+#     - label: website
+#       url: https://false-benchmark-progress.com
+#     - label: code
+#       url: https://github.com/ysfalh/false-benchmark-progress
 
 - category: "Main Publications"
   year: 2026
@@ -19,14 +19,17 @@
       url: https://arxiv.org/abs/2609.32109
     - label: code
       url: https://github.com/ysfalh/multi-criteria-benchmarks
+    - label: blogpost
+      url: https://false-benchmark-progress.com
 
 - category: "Main Publications"
   year: 2026
   title: "The Distillation Game: Adaptive Evaluations & Efficient Defenses"
   authors: "Y. Allouah*, M. Haghifam*, S. Koyejo, R. Shokri."
   author_note: "* equal contribution"
-  venue: "ICML Workshop on Foundations of Deep Generative Models (FoGen), 2026"
-  workshop_only: true
+  venue: "International Conference on Learning Representations (ICLR), 2027"
+  venue_note: "ICML Workshop on Foundations of Deep Generative Models (FoGen), 2026"
+  workshop_only: false
   recent: true
   links:
     - label: paper
