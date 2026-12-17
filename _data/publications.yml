@@ -53,7 +53,7 @@
 - category: "Main Publications"
   year: 2026
   title: "Efficient Prediction of Pass@k Scaling in Large Language Models"
-  authors: "J. Kazdan, R. Schaeffer, Y. Allouah, C. Sullivan, K. Yu, N. Levi, S. Koyejo."
+  authors: "J. Kazdan, C. Sullivan, R. Schaeffer, Y. Allouah, K. Yu, N. Levi, S. Koyejo."
   venue: "Conference on Neural Information Processing Systems (NeurIPS), 2026"
   links:
     - label: paper
